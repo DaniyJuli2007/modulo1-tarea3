@@ -1,0 +1,4 @@
+Es importante porque herramientas como Git permiten guardar un historial de todos los cambios realizados en un proyecto. 
+Esto ayuda a los desarrolladores a saber qué modificaciones se hicieron, quién las realizó y cuándo ocurrieron.
+Además, facilita el trabajo en equipo, evita la pérdida de información y permite recuperar versiones anteriores si ocurre un error. 
+También ayuda a mantener el proyecto más organizado y seguro durante el desarrollo.
